@@ -1,7 +1,7 @@
 #JRebel, analizadores de codigo y como funcionan… 
 
-* Intrucciones de instalacion
-* Beneficios de uso
+* **Intrucciones de instalación**
+* **Beneficios de uso**
 * Requisitos
 
 ###Por que usar analizadores de codigo en tu proyecto?
