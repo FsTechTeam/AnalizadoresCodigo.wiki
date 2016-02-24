@@ -20,7 +20,7 @@ Muchas veces encontrar errores en el software puede convertirse en una tarea un 
 
 Ejecutar **FindBugs** en Netbeans es realmente sencillo. Lo que tienes que hacer es seleccionar tu proyecto, vas a la barra de menú y seleccionas **_source_** y luego **_inspect_** veras las siguiente ventana:
 
-![](https://drive.google.com/open?id=0B1XqOWyjJ-ZSMWJmUXRlNWQ0TEU)
+![](AnalizadoresCodigo/Captura.de.pantalla.2016-02-23.a.las.11.59.03.p.m.png)
 
 * **Intrucciones de instalación**
 * **Beneficios de uso**
