@@ -51,7 +51,11 @@ Una vez instalado FindBugs presionas **_Inspect_**
 
 ####Instalar el plugin en Netbeans
 Ve a la barra de menú ->tools->plugins->available plugins ->EasyPMD->Seleccionar-> install ->Aceptar términos ->Finish-> restar IDE NOW 
+
+
 ####Configuración 
+Añadimos todas las reglas y filtros por las que pasara nuestro código: 
+![](https://github.com/FsTechTeam/AnalizadoresCodigo/blob/master/Captura.de.pantalla.2016-02-24.a.las.12.38.36.a.m.png?raw=true)
 
 
 
