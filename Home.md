@@ -41,8 +41,3 @@ Una vez instalado FindBugs presionas **_Inspect_**
 
 
 
-* **Intrucciones de instalación**
-* **Beneficios de uso**
-* **Requisitos
-
-##Instrucciones de instalación 
