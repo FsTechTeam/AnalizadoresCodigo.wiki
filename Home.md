@@ -51,11 +51,15 @@ Una vez instalado FindBugs presionas **_Inspect_**
 
 ####Instalar el plugin en Netbeans
 Ve a la barra de menú ->tools->plugins->available plugins ->EasyPMD->Seleccionar-> install ->Aceptar términos ->Finish-> restar IDE NOW 
+![](https://github.com/FsTechTeam/AnalizadoresCodigo/blob/master/Captura.de.pantalla.2016-02-24.a.las.12.42.38.a.m.png?raw=true)
+
+![](https://github.com/FsTechTeam/AnalizadoresCodigo/blob/master/Captura.de.pantalla.2016-02-24.a.las.12.42.43.a.m.png?raw=true)
 
 
 ####Configuración 
 Añadimos todas las reglas y filtros por las que pasara nuestro código: 
 ![](https://github.com/FsTechTeam/AnalizadoresCodigo/blob/master/Captura.de.pantalla.2016-02-24.a.las.12.38.36.a.m.png?raw=true)
 
+Una vez hecho esto seleccionamos el proyecto o archivo del proyecto que queramos analizar nos vamos a la barra de menú, seleccionamos **_Windows_** luego click en **_Action Items_**
 
 
