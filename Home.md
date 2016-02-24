@@ -10,6 +10,13 @@ El analizador estático de código, para ello, recibirá el código fuente de nu
 
 Muchas veces encontrar errores en el software puede convertirse en una tarea un poco complicada. En los últimos años se han desarrollado técnicas efectivas para hacer código cada vez mejor estructurado y fuerte. En este tutoría nos enfocaremos en dos herramientas específicamente: FindBugs y PMD.
 
+####Requisitos
+
+* Netbeans IDE 8.0.2
+* Pluggin EasyPMD
+* FindBugs
+
+
 ***
 
 ###Que es FindBugs?
@@ -38,6 +45,13 @@ Una vez instalado FindBugs presionas **_Inspect_**
 * Eficiencia del código
 * Seguridad
 
+
+###Que es PMD?
+**PMD** es un analizador estático de código que utiliza unos conjuntos de reglas para identificar problemas dentro del software, ya sean posibles bugs, código muerto, duplicado, etc. La importancia de esta herramienta es que podemos entregar un producto de calidad a nuestros clientes, ya que dentro de sus reglas se encuentra incluido las buenas practicas de programación con Java.
+
+####Instalar el plugin en Netbeans
+Ve a la barra de menú ->tools->plugins->available plugins ->EasyPMD->Seleccionar-> install ->Aceptar términos ->Finish-> restar IDE NOW 
+####Configuración 
 
 
 
