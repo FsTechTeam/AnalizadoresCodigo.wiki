@@ -62,4 +62,9 @@ Añadimos todas las reglas y filtros por las que pasara nuestro código:
 
 Una vez hecho esto seleccionamos el proyecto o archivo del proyecto que queramos analizar nos vamos a la barra de menú, seleccionamos **_Windows_** luego click en **_Action Items_**
 
+###JRebel
+**JRebel** es una herramienta de productividad que permite a los desarrolladores recargar cambios hechos en el código instantáneamente evitando así la recopilación, reinicio y la recarga del proyecto como normalmente se hace. **JRebel** permite a los desarrolladores hacer mas en la misma cantidad de tiempo y sin perder la concentración y recursos, con esta herramienta se acabaron las largas esperas de compilación.
+
+
+
 
