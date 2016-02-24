@@ -1,9 +1,29 @@
-#JRebel, analizadores de codigo y como funcionan… 
+#Analizadores de código y JRebel
+
+Imaginemos que somos miembros de un equipo de desarrollo. Nos encontramos creando cierto software y en un momento determinado nos planteamos **_analizar estáticamente el código_**. ¿A qué nos referimos con esto?, ¿qué vamos a hacer exactamente?, ¿en qué consiste esta tarea?
+
+
+#####"El análisis estático del código es el proceso de evaluar el software sin ejecutarlo"
+
+Es, por tanto, una técnica que se aplica directamente sobre el código fuente tal cual, sin transformaciones previas ni cambios de ningún tipo. La idea es que, en base a ese código fuente, podamos obtener información que nos permita mejorar la base de código manteniendo la semántica original.
+El analizador estático de código, para ello, recibirá el código fuente de nuestro programa, lo procesará intentando averiguar qué es lo que queremos que haga y nos dará sugerencias con las que poder mejorar ese código.
+
+Muchas veces encontrar errores en el software puede convertirse en una tarea un poco complicada. En los últimos años se han desarrollado técnicas efectivas para hacer código cada vez mejor estructurado y fuerte. En este tutoría nos enfocaremos en dos herramientas específicamente: FindBugs y PMD.
+
+***
+
+###Que es FindBugs?
+
+**FindBugs** es una herramienta de código abierto que nos ayuda a la detección de errores en nuestros proyectos de Java. **FindBugs** se encarga de buscar instancias de código que puedan afectar la eficiencia del código, estas coincidencias son llamadas "patrones de error". **FindBugs** hace uso del análisis estático de código para examinar las instrucciones y encontrarle coincidencia con una lista de mas de 200 "patrones de error" tales como **_null pointers, ciclos infinitos, mal uso de las librerías de java, ... etc._**
+
+####FindBugs en Netbeans
+
+Ejecutar **FindBugs** en Netbeans es realmente sencillo. Lo que tienes que hacer es seleccionar tu proyecto, vas a la barra de menú y seleccionas **_source_** y luego **_inspect_** veras las siguiente ventana:
+
+![](https://drive.google.com/open?id=0B1XqOWyjJ-ZSMWJmUXRlNWQ0TEU)
 
 * **Intrucciones de instalación**
 * **Beneficios de uso**
-* Requisitos
+* **Requisitos
 
-###Por que usar analizadores de codigo en tu proyecto?
-1. Buenas practicas de desarrollo
-2. Habla bien de ti
+##Instrucciones de instalación 
