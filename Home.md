@@ -15,6 +15,7 @@ Muchas veces encontrar errores en el software puede convertirse en una tarea un 
 * Netbeans IDE 8.0.2
 * Pluggin EasyPMD
 * FindBugs
+* JRebel plugin
 
 
 ***
