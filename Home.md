@@ -28,6 +28,15 @@ Luego veras una ventana como esta:
 
 Una vez instalado FindBugs presionas **_Inspect_**
 
+####Tipos de patrones de error que **FindBugs** puede encontrar:
+
+* Malas practicas de codificación
+* Correcciones
+* Codificación Maliciosa
+* Vulnerabilidades
+* Correcciones en programación de hilos
+* Eficiencia del código
+* Seguridad
 
 
 
